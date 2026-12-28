@@ -1,0 +1,22 @@
+.logoTexto {
+    position: relative;
+    display: block;
+    z-index: 0;
+    font-family: "Jolly Lodger", cursive;
+    color: var(--morado-titulo);
+    -webkit-text-stroke: 2.5px var(--color-texto-negro);
+    /* PINTA EL RELLENO SOBRE EL BORDE PARA QUE EL STROKE SOLO SE VEA POR FUERA */
+    paint-order: stroke fill;
+}
+
+.logoTexto::before {
+    /* EL CONTENIDO ES LO QUE CONTENGA EL ATRIBUTO data-text */
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    /* LA DESPLAZAMOS A LA IZQUIERDA*/
+    left: -0.08em;
+    /* ENVIAMOS LA PALABRA AL FONDO */
+    z-index: -1;
+    color: var(--violeta-titulo);
+}
