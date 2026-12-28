@@ -2,3 +2,10 @@
     margin: 0;
     padding: 0;
 }
+
+:root {
+    --morado-titulo: #8112dd;
+    --violeta-titulo: #a88ee7;
+    --color-texto-negro: #000;
+    --color-texto-blanco: #fff;
+}
