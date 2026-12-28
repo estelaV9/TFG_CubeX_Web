@@ -9,3 +9,7 @@
     --color-texto-negro: #000;
     --color-texto-blanco: #fff;
 }
+
+[data-theme="dark"] {
+
+} /* MODO OSCURO */
