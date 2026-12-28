@@ -3,6 +3,11 @@
     padding: 0;
 }
 
+@font-face {
+    font-family: "Jolly Lodger";
+    src: url("../src/assets/fonts/JollyLodger-Regular.ttf");
+} /* FUENTE PARA EL TITULO */
+
 :root {
     --morado-titulo: #8112dd;
     --violeta-titulo: #a88ee7;
