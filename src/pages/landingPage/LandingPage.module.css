@@ -1,0 +1,7 @@
+.landing {
+    /* PARA QUE OCUPE TODA LA PANTALLA */
+    min-height: 100vh;
+    background-size: cover;
+    background-image: url("../../assets/bg.jpeg");
+    background-position: center;
+}
