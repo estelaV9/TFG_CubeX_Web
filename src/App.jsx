@@ -1,10 +1,11 @@
-function App() {
+import LandingPage from "./pages/landingPage/LandingPage.jsx";
 
-  return (
-    <>
-      <h1>CubeX</h1>
-    </>
-  )
+function App() {
+    return (
+        <>
+            <LandingPage></LandingPage>
+        </>
+    )
 }
 
 export default App
