@@ -7,4 +7,7 @@
     url("../../assets/bg.jpeg");
     background-position: center;
     color: var(--color-texto-blanco);
+
+    display: flex;
+    flex-direction: column;
 }
