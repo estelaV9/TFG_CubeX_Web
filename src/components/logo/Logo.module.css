@@ -7,6 +7,8 @@
     -webkit-text-stroke: 2.5px var(--color-texto-negro);
     /* PINTA EL RELLENO SOBRE EL BORDE PARA QUE EL STROKE SOLO SE VEA POR FUERA */
     paint-order: stroke fill;
+    /* PARTE LA PALABRA CUANDO NO CABE */
+    overflow-wrap: anywhere;
 }
 
 .logoTexto::before {
