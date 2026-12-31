@@ -2,6 +2,9 @@
     /* PARA QUE OCUPE TODA LA PANTALLA */
     min-height: 100vh;
     background-size: cover;
-    background-image: url("../../assets/bg.jpeg");
+    /* AÑADIMOS UNA CAPA NEGRA PARA QUE QUEDE MENOS BRILLOSO EL FONDO */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+    url("../../assets/bg.jpeg");
     background-position: center;
+    color: var(--color-texto-blanco);
 }
