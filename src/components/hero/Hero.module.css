@@ -1,0 +1,57 @@
+.heroFlex {
+    display: grid;
+    /*MOVIL UNA COLUMNA QUE OCUPA TODO */
+    grid-template-columns: 1fr;
+    align-items: center;
+    gap: 2rem;
+    padding: 2em 1rem;
+    /* LE DAMOS UN ANCHO MAXIMO PARA QUE NO SE ESTIRE EN PANTALLAS GRANDES */
+    max-width: 100rem;
+    margin-inline: auto;
+
+    /* OCUPA EL ALTO QUE SOBRA */
+    flex: 1;
+}
+
+.imgCubixContenido {
+    width: 100%;
+    /* MAXIMO DE LA IMAGEN */
+    max-width: 45rem;
+    justify-self: center;
+}
+
+.imgCubixContenido img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.titleContenido { font-size: clamp(2.25rem, 1rem + 4vw, 5rem); line-height: 1.1;}
+
+.descripcionContenido {
+    font-size: clamp(1.1rem, 0.6rem + 1.5vw, 2.25rem);
+    line-height: 1.4;
+    margin-top: 1.5rem;
+}
+
+.boldText { font-weight: bold; }
+
+.inicioBtt {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 0.75rem 2rem;
+    /* CLAMP(min, ideal, max): LA LETRA CRECE CON LA PANTALLA
+       0.5vw ES EL 5% DEL ANCHO */
+    font-size: clamp(1.1rem, 1rem + 0.5vw, 1.5rem);
+    color: var(--color-texto-blanco);
+    background-color: var(--navbar-bg);
+    border: 2px solid var(--color-texto-blanco);
+    border-radius: 1.5em;
+    text-decoration: none;
+}
+
+@media (min-width: 992px) {
+    /* HAY 5 PARTES POR LO QUE EL TEXTO OCUPA 3 PARTES Y LA IMAGEN 2 */
+    .heroFlex { grid-template-columns: 3fr 2fr; padding: 2rem 6rem; }
+    .contenido { text-align: left; }
+}
