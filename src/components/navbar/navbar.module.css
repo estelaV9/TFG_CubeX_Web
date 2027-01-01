@@ -1,0 +1,110 @@
+.displayFlex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbarFlex {
+    /* BAJA DE LINEA Y HACE QUE SE QUEDE EN EL SITIO EL ICONO DE MENU */
+    flex-wrap: wrap;
+    padding: 1rem 0 0;
+}
+
+.logoImg {
+    width: clamp(4rem, 2rem + 8.9vw, 6rem);
+    margin-left: 1rem;
+}
+
+/********* BOTON HAMBURGUESA **********/
+.burgerBtt {
+    /* USAOMS GRID PARA PONER LOS DOS BOTONES UNO ENCIMA DE OTRO */
+    display: grid;
+    /* EN MOVIL APARECE EL ICONO */
+    background: none;
+    border: none;
+    padding: 0.5rem;
+    cursor: pointer;
+    margin-right: 1rem;
+}
+
+.burgerIcon {
+    /* PONEMOS EL ICONO EN LA MISMA CASILLA (SE APILAN) */
+    grid-area: 1/1;
+    /* AÑADIMOS UNA ANIMACION PASA PASAR DE UN ICONO A OTRO */
+    transition: 0.3s;
+    width: 2em;
+    height: 2em;
+}
+
+.oculto {
+    opacity: 0; /* SE OCULTA */
+    /* HACEMOS UNA ROTACION PARA CUANDO HAGA LA ANIMACION DE PASAR DE UN ICONO A OTRO*/
+    transform: rotate(90deg);
+}
+
+/********* BOTON HAMBURGUESA **********/
+.menu {
+    /* EN MOVIL NO SE MUESTRA EL MENU */
+    display: none;
+    /* OCUPA TODA LA LINEA */
+    width: 100%;
+    background: var(--navbar-bg);
+}
+
+.open {display: block;}
+
+/********* ENLACES **********/
+.navbarLinks {
+    display: flex;
+    flex-direction: column;
+    /* ALINEAMOS LOS ITEMS A LA DERECHA */
+    align-items: flex-end;
+    padding: 1.5rem;
+    gap: 2em;
+    list-style: none;
+}
+
+.navbarLinks a {
+    font-size: clamp(1.1rem, 0.9rem + 0.5vw, 1.5rem);
+    text-decoration: none;
+    color: var(--color-texto-blanco);
+    /* PADDING PARA TENER MAS ESPACIO PARA PULSAR */
+    display: inline-block;
+    padding: 0.75rem 1rem;
+}
+
+.navbarLinks li:last-child a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border: 2px solid var(--color-texto-blanco);
+    border-radius: 8px;
+    box-shadow: 0.3rem 0.3rem 0 0 var(--color-texto-blanco),
+    inset 0.3rem 0.3rem 0 0 var(--color-texto-blanco);
+    transition: 0.5s;
+}
+
+.navbarLinks li:last-child a:hover {
+    color: var(--navbar-bg);
+    box-shadow: 0 0 0 0 var(--color-texto-blanco),
+    inset 6rem 4.5rem 0 0 var(--color-texto-blanco);
+}
+
+
+/********* DESKTOP **********/
+@media (min-width: 992px) {
+    .navbarFlex { padding: 1.5rem 6rem 0; }
+
+    .burgerBtt { display: none; }
+
+    .menu {
+        display: block;
+        width: auto;
+        background: none;
+    }
+
+    .navbarLinks {
+        flex-direction: row;
+        align-items: center;
+        padding: 0;
+    }
+}
